@@ -1,0 +1,67 @@
+<?php
+$pageTitle = $pageTitle ?? 'Drivrr Group — Irish Software for Transport, Trades & Business';
+$pageDescription = $pageDescription ?? 'Drivrr Group builds practical, self-serve software for transport, fleets, workshops, trades, invoicing, and hospitality across Ireland and Europe.';
+$canonicalPath = $canonicalPath ?? '/';
+$canonicalUrl = 'https://drivrrgroup.com' . $canonicalPath;
+$includeOrgSchema = $includeOrgSchema ?? false;
+?><!DOCTYPE html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?></title>
+  <meta name="description" content="<?php echo htmlspecialchars($pageDescription, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="<?php echo htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta name="theme-color" content="#0F172A">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Drivrr Group">
+  <meta property="og:title" content="<?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta property="og:description" content="<?php echo htmlspecialchars($pageDescription, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta property="og:url" content="<?php echo htmlspecialchars($canonicalUrl, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta property="og:image" content="https://drivrrgroup.com/assets/img/og-share.png">
+  <meta property="og:locale" content="en_IE">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="<?php echo htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta name="twitter:description" content="<?php echo htmlspecialchars($pageDescription, ENT_QUOTES, 'UTF-8'); ?>">
+  <meta name="twitter:image" content="https://drivrrgroup.com/assets/img/og-share.png">
+
+  <link rel="stylesheet" href="/assets/css/style.css?v=1">
+<?php if ($includeOrgSchema): ?>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Drivrr Group",
+    "url": "https://drivrrgroup.com/",
+    "logo": "https://drivrrgroup.com/assets/logos/drivrr-group.png",
+    "email": "hello@drivrr.ie",
+    "founder": {
+      "@type": "Person",
+      "name": "Ken Moloney"
+    },
+    "areaServed": ["IE", "EU"],
+    "award": "Irish Logistics & Transport Awards 2026 — Best Use of Technology Winner",
+    "description": "Irish software group building practical digital platforms for transport, fleet compliance, workshops, trades, invoicing, and hospitality.",
+    "brand": [
+      { "@type": "Brand", "name": "Drivrr.ie", "url": "https://drivrr.ie" },
+      { "@type": "Brand", "name": "Drivrr.eu", "url": "https://drivrr.eu" },
+      { "@type": "Brand", "name": "TransportManager.ie", "url": "https://transportmanager.ie" },
+      { "@type": "Brand", "name": "Walkaround.ie", "url": "https://walkaround.ie" },
+      { "@type": "Brand", "name": "ServiceManager.ie", "url": "https://servicemanager.ie" },
+      { "@type": "Brand", "name": "VATInvoicing.com", "url": "https://vatinvoicing.com" },
+      { "@type": "Brand", "name": "OfficeManager.ie", "url": "https://officemanager.ie" },
+      { "@type": "Brand", "name": "JobSheet.ie", "url": "https://jobsheet.ie" },
+      { "@type": "Brand", "name": "OrderOnline.ie", "url": "https://orderonline.ie" }
+    ]
+  }
+  </script>
+<?php endif; ?>
+</head>
+<body>
