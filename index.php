@@ -218,7 +218,7 @@ include __DIR__ . '/includes/header.php';
     <div class="container">
       <div class="section-header">
         <span class="section-kicker">Drivrr Group Books</span>
-        <h2>Practical transport log books and the Miles the Truck series</h2>
+        <h2>Practical transport log books and Miles Transport Adventures</h2>
         <p>Printed record books for drivers, fleets and transport managers, plus children's stories that bring the world of transport to life.</p>
       </div>
       <h3 class="books-group-title">Transport &amp; Fleet Books</h3>
@@ -278,7 +278,7 @@ include __DIR__ . '/includes/header.php';
             <span class="book-link">View on Amazon &rarr;</span>
           </a>
       </div>
-      <h3 class="books-group-title">Miles the Truck — Children's Series</h3>
+      <h3 class="books-group-title">Miles Transport Adventures — Children's Series</h3>
       <div class="book-grid">
           <a class="book-card" href="https://www.amazon.co.uk/dp/B0HHX7B778" target="_blank" rel="noopener">
             <div class="book-cover m"><img src="/assets/books/B0HHX7B778.jpg" alt="Miles and the Big Delivery cover" loading="lazy"></div>
