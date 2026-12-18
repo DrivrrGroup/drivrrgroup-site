@@ -93,7 +93,7 @@ $products = [
     'sector_label' => 'Hospitality',
     'description' => 'Commission-free online ordering for Irish hospitality, helping takeaways, cafes, and restaurants keep every order direct.',
     'cta' => 'Visit orderonline.ie',
-    'badge' => null,
+    'badge' => 'Launching Soon',
   ],
 ];
 

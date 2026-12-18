@@ -7,8 +7,7 @@
     <nav class="nav-desktop" aria-label="Primary">
       <a href="/#products">Products</a>
       <a href="/#books">Books</a>
-      <a href="/#books">Books</a>
-    <a href="/#about">About</a>
+      <a href="/#about">About</a>
       <a href="/#recognition">Recognition</a>
       <a href="/#contact" class="nav-cta">hello@drivrr.ie</a>
     </nav>
@@ -24,6 +23,7 @@
 
   <nav id="mobile-nav" class="nav-mobile" data-mobile-nav aria-label="Mobile navigation">
     <a href="/#products">Products</a>
+    <a href="/#books">Books</a>
     <a href="/#about">About</a>
     <a href="/#recognition">Recognition</a>
     <a href="/#contact">Contact (hello@drivrr.ie)</a>
