@@ -248,7 +248,7 @@ include __DIR__ . '/includes/header.php';
             <span class="book-link">View on Amazon &rarr;</span>
           </a>
           <a class="book-card" href="https://www.amazon.co.uk/dp/B0HSLX41N9" target="_blank" rel="noopener">
-            <div class="book-cover t"><span>Lift Truck Pre-Use Check &amp; Defect Record</span></div>
+            <div class="book-cover t"><img src="/assets/books/B0HSLX41N9.jpg" alt="Lift Truck Pre-Use Check &amp; Defect Record cover" loading="lazy"></div>
             <h4>Lift Truck Pre-Use Check &amp; Defect Record</h4>
             <p>Weekly inspection sheets for forklift operators and supervisors.</p>
             <span class="book-link">View on Amazon &rarr;</span>
