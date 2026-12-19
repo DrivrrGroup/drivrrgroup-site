@@ -63,5 +63,6 @@ $includeOrgSchema = $includeOrgSchema ?? false;
   }
   </script>
 <?php endif; ?>
+  <meta name="google-site-verification" content="oGdD_cPXuCiCAe6y7Dy_9TrVTDk0UmbME5eWCEL7LCU">
 </head>
 <body>
