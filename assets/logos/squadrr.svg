@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="sqBg" x1="32" y1="24" x2="480" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#198744"/>
+      <stop offset="55%" stop-color="#15803D"/>
+      <stop offset="100%" stop-color="#0E4F27"/>
+    </linearGradient>
+    <linearGradient id="sqGold" x1="212" y1="212" x2="300" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Heritage Irish Pitch Green Rounded Tile -->
+  <rect width="512" height="512" rx="116" fill="url(#sqBg)"/>
+
+  <!-- Subtle Inner Heritage Shield Frame -->
+  <path d="M256 48 L420 104 V252 C420 354 348 432 256 464 C164 432 92 354 92 252 V104 L256 48 Z"
+        fill="#0A391C" fill-opacity="0.28" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="8"/>
+
+  <!-- Top Athletic Squad Ribbon (Upper Interlocking S) -->
+  <path d="M356 138 H220 C174 138 144 166 144 205 C144 242 174 264 218 272 L286 284 L334 234 L224 214 C212 212 206 206 206 198 C206 190 214 185 228 185 H334 L356 138 Z"
+        fill="#FFFFFF"/>
+
+  <!-- Bottom Athletic Squad Ribbon (Lower Interlocking S — Mirrored Symmetry) -->
+  <path d="M156 374 H292 C338 374 368 346 368 307 C368 270 338 248 294 240 L226 228 L178 278 L288 298 C300 300 306 306 306 314 C306 322 298 327 284 327 H178 L156 374 Z"
+        fill="#FFFFFF"/>
+
+  <!-- Heritage Club-Gold Kickoff Diamond (Center Interlock) -->
+  <path d="M256 222 L296 256 L256 290 L216 256 Z" fill="url(#sqGold)"/>
+</svg>

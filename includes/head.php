@@ -58,7 +58,8 @@ $includeOrgSchema = $includeOrgSchema ?? false;
       { "@type": "Brand", "name": "VATInvoicing.com", "url": "https://vatinvoicing.com" },
       { "@type": "Brand", "name": "OfficeManager.ie", "url": "https://officemanager.ie" },
       { "@type": "Brand", "name": "JobSheet.ie", "url": "https://jobsheet.ie" },
-      { "@type": "Brand", "name": "OrderOnline.ie", "url": "https://orderonline.ie" }
+      { "@type": "Brand", "name": "OrderOnline.ie", "url": "https://orderonline.ie" },
+      { "@type": "Brand", "name": "Squadrr", "url": "https://squadrr.com" }
     ]
   }
   </script>

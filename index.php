@@ -95,6 +95,16 @@ $products = [
     'cta' => 'Visit orderonline.ie',
     'badge' => 'Launching Soon',
   ],
+  [
+    'name' => 'Squadrr',
+    'url' => 'https://squadrr.com',
+    'logo' => '/assets/logos/squadrr.svg',
+    'sector' => 'sports',
+    'sector_label' => 'Sports Tech',
+    'description' => 'League and club sports platform with automated fixtures, conflict-free referee assigning, split digital match cards, and direct-to-club payouts.',
+    'cta' => 'Visit squadrr.com',
+    'badge' => null,
+  ],
 ];
 
 include __DIR__ . '/includes/head.php';
@@ -128,7 +138,7 @@ include __DIR__ . '/includes/header.php';
         <p>Winner — <strong>Best Use of Technology</strong>, recognising practical software innovation across the Irish transport sector.</p>
         <div class="hero-stats">
           <div class="stat-item">
-            <strong>9</strong>
+            <strong>10</strong>
             <span>Focused Products</span>
           </div>
           <div class="stat-item">
@@ -148,15 +158,16 @@ include __DIR__ . '/includes/header.php';
     <div class="container">
       <div class="section-header">
         <span class="section-kicker">Our Portfolio</span>
-        <h2>Nine focused platforms under one Irish group</h2>
-        <p>Each product solves one operational job cleanly — from hiring HGV drivers and logging daily vehicle walkarounds to running workshops, trade job sheets, VAT invoicing, and commission-free hospitality ordering.</p>
+        <h2>Ten focused platforms under one Irish group</h2>
+        <p>Each product solves one operational job cleanly — from hiring HGV drivers and logging daily vehicle walkarounds to running workshops, trade job sheets, VAT invoicing, commission-free hospitality ordering, and grassroots league and club sport.</p>
       </div>
 
       <div class="filter-bar" role="group" aria-label="Filter products by sector">
-        <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All Products (9)</button>
+        <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All Products (10)</button>
         <button type="button" class="filter-pill" data-filter="transport" aria-pressed="false">Transport, Fleet &amp; Workshop (5)</button>
         <button type="button" class="filter-pill" data-filter="business" aria-pressed="false">Trades &amp; Invoicing (3)</button>
         <button type="button" class="filter-pill" data-filter="hospitality" aria-pressed="false">Hospitality (1)</button>
+        <button type="button" class="filter-pill" data-filter="sports" aria-pressed="false">Sports (1)</button>
       </div>
 
       <div class="product-grid">

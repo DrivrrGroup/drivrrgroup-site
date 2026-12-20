@@ -25,6 +25,7 @@
           <li><a href="https://officemanager.ie" target="_blank" rel="noopener">OfficeManager.ie</a></li>
           <li><a href="https://jobsheet.ie" target="_blank" rel="noopener">JobSheet.ie</a></li>
           <li><a href="https://orderonline.ie" target="_blank" rel="noopener">OrderOnline.ie</a></li>
+          <li><a href="https://squadrr.com" target="_blank" rel="noopener">Squadrr</a></li>
         </ul>
       </div>
 
