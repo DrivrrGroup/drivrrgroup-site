@@ -98,7 +98,7 @@ $products = [
   [
     'name' => 'Squadrr',
     'url' => 'https://squadrr.com',
-    'logo' => '/assets/logos/squadrr.svg',
+    'logo' => '/assets/logos/squadrr.png',
     'sector' => 'sports',
     'sector_label' => 'Sports Tech',
     'description' => 'League and club sports platform with automated fixtures, conflict-free referee assigning, split digital match cards, and direct-to-club payouts.',
