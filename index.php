@@ -51,9 +51,9 @@ $products = [
     'logo' => '/assets/logos/servicemanager.png',
     'sector' => 'transport',
     'sector_label' => 'Garage & Workshop',
-    'description' => 'Garage & workshop software for Ireland — bays, job cards, parts, mechanics, and invoicing in one clean workspace.',
+    'description' => 'Irish garage & workshop management software — drag-and-drop bay calendar, online bookings, Red/Amber/Green eVHC with photos, Customer Portal, owner profit & tech productivity dashboard, and Irish VAT invoicing (13.5% / 23% / 0%).',
     'cta' => 'Visit servicemanager.ie',
-    'badge' => 'Launching Soon',
+    'badge' => null,
   ],
   [
     'name' => 'VATInvoicing.com',
