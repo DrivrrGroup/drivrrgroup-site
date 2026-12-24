@@ -1,6 +1,9 @@
 # DrivrrGroup.com — Cloudways / Apache Production Rules
 DirectoryIndex index.php
 
+# Visit counter storage: deny direct access.
+RedirectMatch 404 ^/includes/data(/|$)
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   # Force HTTPS and non-www canonical

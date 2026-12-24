@@ -125,3 +125,22 @@
     });
   }
 })();
+
+  // Footer total-visits counter (GDPR-friendly: POST, no cookies, no personal data stored)
+  var visitPill = document.querySelector('[data-visit-counter]');
+  if (visitPill && window.fetch) {
+    fetch('/api/visit.php', {
+      method: 'POST',
+      credentials: 'omit',
+      cache: 'no-store',
+      headers: { 'Accept': 'application/json' }
+    }).then(function (res) {
+      return res.ok ? res.json() : null;
+    }).then(function (data) {
+      if (!data || !data.ok || typeof data.total !== 'number') return;
+      var out = visitPill.querySelector('[data-visit-total]');
+      if (!out) return;
+      try { out.textContent = data.total.toLocaleString('en-IE'); } catch (e) { out.textContent = String(data.total); }
+      visitPill.hidden = false;
+    }).catch(function () { /* counter is optional; fail silently */ });
+  }

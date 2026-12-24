@@ -1052,3 +1052,19 @@ a:focus-visible, button:focus-visible {
 .product-card:hover, .book-card:hover {
   transform: translateY(-3px);
 }
+
+/* Footer total-visits counter */
+.visit-counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border: 1px solid rgba(148, 163, 184, 0.22);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: #94A3B8;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.visit-counter[hidden] { display: none; }
+.visit-counter svg { opacity: 0.8; flex: none; }

@@ -46,10 +46,14 @@
     <div class="footer-bottom">
       <span>Drivrr Group — Trading name of Ken Moloney (Sole Trader), Ireland.</span>
       <span>&copy; <?php echo date('Y'); ?> Drivrr Group. All rights reserved.</span>
+      <span class="visit-counter" data-visit-counter hidden title="Total page visits across Drivrr Group. Counted anonymously, with no cookies.">
+        <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+        <span data-visit-total></span> total visits
+      </span>
     </div>
   </div>
 </footer>
 <?php include __DIR__ . '/cookie-consent.php'; ?>
-<script src="/assets/js/main.js?v=1" defer></script>
+<script src="/assets/js/main.js?v=2" defer></script>
 </body>
 </html>
