@@ -1,4 +1,12 @@
 <?php
+if (!headers_sent()) {
+  header('Strict-Transport-Security: max-age=31536000; includeSubDomains');
+  header('X-Frame-Options: SAMEORIGIN');
+  header('X-Content-Type-Options: nosniff');
+  header('Referrer-Policy: strict-origin-when-cross-origin');
+  header('Permissions-Policy: geolocation=(), microphone=(), camera=()');
+  header("Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'");
+}
 $pageTitle = $pageTitle ?? 'Drivrr Group — Irish Software for Transport, Trades & Business';
 $pageDescription = $pageDescription ?? 'Drivrr Group builds practical, self-serve software for transport, fleets, workshops, trades, invoicing, and hospitality across Ireland and Europe.';
 $canonicalPath = $canonicalPath ?? '/';

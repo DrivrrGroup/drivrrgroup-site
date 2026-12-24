@@ -1039,3 +1039,16 @@ a {
     padding: 28px 24px;
   }
 }
+
+/* Visual & Accessibility Polish (2026-12-24) */
+html, body { overflow-x: clip; }
+a:focus-visible, button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+.product-card, .book-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.product-card:hover, .book-card:hover {
+  transform: translateY(-3px);
+}
