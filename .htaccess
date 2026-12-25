@@ -15,6 +15,7 @@ RedirectMatch 404 ^/includes/data(/|$)
   RewriteRule ^privacy/?$ /privacy.php [L]
   RewriteRule ^cookies/?$ /cookies.php [L]
   RewriteRule ^baydash/?$ /baydash.php [L]
+  RewriteRule ^unspell/?$ /unspell.php [L]
 </IfModule>
 
 <IfModule mod_headers.c>
