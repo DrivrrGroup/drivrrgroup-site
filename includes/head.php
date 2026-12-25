@@ -1,5 +1,10 @@
 <?php
 if (!headers_sent()) {
+  $dgHost = strtolower(preg_replace('/:\d+$/', '', (string) ($_SERVER['HTTP_HOST'] ?? '')));
+  if ($dgHost === 'www.drivrrgroup.com' && in_array($_SERVER['REQUEST_METHOD'] ?? 'GET', ['GET', 'HEAD'], true)) {
+    header('Location: https://drivrrgroup.com' . ($_SERVER['REQUEST_URI'] ?? '/'), true, 301);
+    exit;
+  }
   header('Strict-Transport-Security: max-age=31536000; includeSubDomains');
   header('X-Frame-Options: SAMEORIGIN');
   header('X-Content-Type-Options: nosniff');
